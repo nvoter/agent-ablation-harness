@@ -1,0 +1,17 @@
+configuration,coverage,compile_rate,tests_green_rate,pass_at_1,status
+fb0_b3_mem0_rag0,100/100,0.26,0.17,0.17,complete
+fb0_b3_mem0_rag1,100/100,0.28,0.16,0.16,complete
+fb0_b3_mem1_rag0,100/100,0.28,0.18,0.17,complete
+fb0_b3_mem1_rag1,100/100,0.28,0.18,0.18,complete
+fb0_b8_mem0_rag0,100/100,0.3,0.2,0.2,complete
+fb0_b8_mem0_rag1,100/100,0.29,0.17,0.17,complete
+fb0_b8_mem1_rag0,100/100,0.27,0.16,0.16,complete
+fb0_b8_mem1_rag1,100/100,0.3,0.2,0.2,complete
+fb1_b3_mem0_rag0,100/100,0.27,0.17,0.17,not completed; counted as failure
+fb1_b3_mem0_rag1,100/100,0.3,0.17,0.17,complete
+fb1_b3_mem1_rag0,100/100,0.27,0.17,0.16,not completed; counted as failure
+fb1_b3_mem1_rag1,100/100,0.28,0.16,0.16,not completed; counted as failure
+fb1_b8_mem0_rag0,100/100,0.45,0.33,0.33,complete
+fb1_b8_mem0_rag1,100/100,0.46,0.35,0.34,complete
+fb1_b8_mem1_rag0,100/100,0.45,0.36,0.35,complete
+fb1_b8_mem1_rag1,100/100,0.47,0.38,0.38,complete

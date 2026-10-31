@@ -1,0 +1,316 @@
+{
+  "expected": 100,
+  "rows": [
+    {
+      "name": "fb0_b3_mem0_rag0",
+      "axes": {
+        "fb": 0,
+        "budget": 3,
+        "memory": 0,
+        "rag": 0
+      },
+      "total": 100,
+      "expected": 100,
+      "compiled": 26,
+      "testsGreen": 17,
+      "passed": 17,
+      "compileRate": 0.26,
+      "testsRate": 0.17,
+      "passAt1": 0.17,
+      "status": "complete"
+    },
+    {
+      "name": "fb0_b3_mem0_rag1",
+      "axes": {
+        "fb": 0,
+        "budget": 3,
+        "memory": 0,
+        "rag": 1
+      },
+      "total": 100,
+      "expected": 100,
+      "compiled": 28,
+      "testsGreen": 16,
+      "passed": 16,
+      "compileRate": 0.28,
+      "testsRate": 0.16,
+      "passAt1": 0.16,
+      "status": "complete"
+    },
+    {
+      "name": "fb0_b3_mem1_rag0",
+      "axes": {
+        "fb": 0,
+        "budget": 3,
+        "memory": 1,
+        "rag": 0
+      },
+      "total": 100,
+      "expected": 100,
+      "compiled": 28,
+      "testsGreen": 18,
+      "passed": 17,
+      "compileRate": 0.28,
+      "testsRate": 0.18,
+      "passAt1": 0.17,
+      "status": "complete"
+    },
+    {
+      "name": "fb0_b3_mem1_rag1",
+      "axes": {
+        "fb": 0,
+        "budget": 3,
+        "memory": 1,
+        "rag": 1
+      },
+      "total": 100,
+      "expected": 100,
+      "compiled": 28,
+      "testsGreen": 18,
+      "passed": 18,
+      "compileRate": 0.28,
+      "testsRate": 0.18,
+      "passAt1": 0.18,
+      "status": "complete"
+    },
+    {
+      "name": "fb0_b8_mem0_rag0",
+      "axes": {
+        "fb": 0,
+        "budget": 8,
+        "memory": 0,
+        "rag": 0
+      },
+      "total": 100,
+      "expected": 100,
+      "compiled": 30,
+      "testsGreen": 20,
+      "passed": 20,
+      "compileRate": 0.3,
+      "testsRate": 0.2,
+      "passAt1": 0.2,
+      "status": "complete"
+    },
+    {
+      "name": "fb0_b8_mem0_rag1",
+      "axes": {
+        "fb": 0,
+        "budget": 8,
+        "memory": 0,
+        "rag": 1
+      },
+      "total": 100,
+      "expected": 100,
+      "compiled": 29,
+      "testsGreen": 17,
+      "passed": 17,
+      "compileRate": 0.29,
+      "testsRate": 0.17,
+      "passAt1": 0.17,
+      "status": "complete"
+    },
+    {
+      "name": "fb0_b8_mem1_rag0",
+      "axes": {
+        "fb": 0,
+        "budget": 8,
+        "memory": 1,
+        "rag": 0
+      },
+      "total": 100,
+      "expected": 100,
+      "compiled": 27,
+      "testsGreen": 16,
+      "passed": 16,
+      "compileRate": 0.27,
+      "testsRate": 0.16,
+      "passAt1": 0.16,
+      "status": "complete"
+    },
+    {
+      "name": "fb0_b8_mem1_rag1",
+      "axes": {
+        "fb": 0,
+        "budget": 8,
+        "memory": 1,
+        "rag": 1
+      },
+      "total": 100,
+      "expected": 100,
+      "compiled": 30,
+      "testsGreen": 20,
+      "passed": 20,
+      "compileRate": 0.3,
+      "testsRate": 0.2,
+      "passAt1": 0.2,
+      "status": "complete"
+    },
+    {
+      "name": "fb1_b3_mem0_rag0",
+      "axes": {
+        "fb": 1,
+        "budget": 3,
+        "memory": 0,
+        "rag": 0
+      },
+      "total": 100,
+      "expected": 100,
+      "compiled": 27,
+      "testsGreen": 17,
+      "passed": 17,
+      "compileRate": 0.27,
+      "testsRate": 0.17,
+      "passAt1": 0.17,
+      "status": "not completed; counted as failure"
+    },
+    {
+      "name": "fb1_b3_mem0_rag1",
+      "axes": {
+        "fb": 1,
+        "budget": 3,
+        "memory": 0,
+        "rag": 1
+      },
+      "total": 100,
+      "expected": 100,
+      "compiled": 30,
+      "testsGreen": 17,
+      "passed": 17,
+      "compileRate": 0.3,
+      "testsRate": 0.17,
+      "passAt1": 0.17,
+      "status": "complete"
+    },
+    {
+      "name": "fb1_b3_mem1_rag0",
+      "axes": {
+        "fb": 1,
+        "budget": 3,
+        "memory": 1,
+        "rag": 0
+      },
+      "total": 100,
+      "expected": 100,
+      "compiled": 27,
+      "testsGreen": 17,
+      "passed": 16,
+      "compileRate": 0.27,
+      "testsRate": 0.17,
+      "passAt1": 0.16,
+      "status": "not completed; counted as failure"
+    },
+    {
+      "name": "fb1_b3_mem1_rag1",
+      "axes": {
+        "fb": 1,
+        "budget": 3,
+        "memory": 1,
+        "rag": 1
+      },
+      "total": 100,
+      "expected": 100,
+      "compiled": 28,
+      "testsGreen": 16,
+      "passed": 16,
+      "compileRate": 0.28,
+      "testsRate": 0.16,
+      "passAt1": 0.16,
+      "status": "not completed; counted as failure"
+    },
+    {
+      "name": "fb1_b8_mem0_rag0",
+      "axes": {
+        "fb": 1,
+        "budget": 8,
+        "memory": 0,
+        "rag": 0
+      },
+      "total": 100,
+      "expected": 100,
+      "compiled": 45,
+      "testsGreen": 33,
+      "passed": 33,
+      "compileRate": 0.45,
+      "testsRate": 0.33,
+      "passAt1": 0.33,
+      "status": "complete"
+    },
+    {
+      "name": "fb1_b8_mem0_rag1",
+      "axes": {
+        "fb": 1,
+        "budget": 8,
+        "memory": 0,
+        "rag": 1
+      },
+      "total": 100,
+      "expected": 100,
+      "compiled": 46,
+      "testsGreen": 35,
+      "passed": 34,
+      "compileRate": 0.46,
+      "testsRate": 0.35,
+      "passAt1": 0.34,
+      "status": "complete"
+    },
+    {
+      "name": "fb1_b8_mem1_rag0",
+      "axes": {
+        "fb": 1,
+        "budget": 8,
+        "memory": 1,
+        "rag": 0
+      },
+      "total": 100,
+      "expected": 100,
+      "compiled": 45,
+      "testsGreen": 36,
+      "passed": 35,
+      "compileRate": 0.45,
+      "testsRate": 0.36,
+      "passAt1": 0.35,
+      "status": "complete"
+    },
+    {
+      "name": "fb1_b8_mem1_rag1",
+      "axes": {
+        "fb": 1,
+        "budget": 8,
+        "memory": 1,
+        "rag": 1
+      },
+      "total": 100,
+      "expected": 100,
+      "compiled": 47,
+      "testsGreen": 38,
+      "passed": 38,
+      "compileRate": 0.47,
+      "testsRate": 0.38,
+      "passAt1": 0.38,
+      "status": "complete"
+    }
+  ],
+  "effects": [
+    [
+      "Compiler feedback (1 − 0)",
+      0.08625,
+      0.08125000000000004
+    ],
+    [
+      "Budget (8 − 3)",
+      0.09625,
+      0.09875
+    ],
+    [
+      "Memory (1 − 0)",
+      -0.0012499999999999734,
+      0.00624999999999995
+    ],
+    [
+      "RAG (1 − 0)",
+      0.013749999999999984,
+      0.006250000000000033
+    ]
+  ],
+  "incompleteEvaluationTask": "PA04/src/main/java/org/apache/commons/lang3/CachedRandomBits.java"
+}

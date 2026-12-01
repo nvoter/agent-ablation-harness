@@ -18,7 +18,7 @@ def main():
     args = parser.parse_args()
     jb = args.javabench_root.resolve()
     bench = Path(__file__).resolve().parent
-    subset = json.loads((bench / 'subset.json').read_text())
+    subset = json.loads((jb / 'datasets/subset100.json').read_text())
     ids = subset['task_ids']
     assert len(ids) == 100 and len(set(ids)) == 100, 'Expected the fixed 100-task subset'
     gold = json.loads((jb / 'datasets/gold_validation.json').read_text())
@@ -63,8 +63,9 @@ def main():
         for source, rel in sources:
             archive.add(source, arcname='bench-qwen/' + str(rel), recursive=False)
             hashes[str(rel)] = hashlib.sha256(source.read_bytes()).hexdigest()
+        all_rows = [json.loads(line) for line in (jb / 'datasets/gold-valid/minimum-context.jsonl').read_text().splitlines() if line.strip()]
         for project in projects:
-            rows = [json.loads(line) for line in (jb / f'datasets/minimum-context/data-{project}.jsonl').read_text().splitlines() if line.strip()]
+            rows = [row for row in all_rows if row['task_id'].startswith(project + '/')]
             rows = [row for row in rows if row['task_id'] in ids]
             assert {row['task_id'] for row in rows} == {task for task in ids if task.startswith(project + '/')}
             data = ''.join(json.dumps(row, ensure_ascii=False) + '\n' for row in rows).encode()

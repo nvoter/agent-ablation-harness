@@ -108,10 +108,11 @@ function average(values) {
 // Marginal effects
 // -----------------------------------------------------------------------------
 
-function marginalEffect(axis, metric) {
+function marginalEffect(axis, metric, include = () => true) {
   const deltas = [];
 
   for (const row of rows) {
+    if (!include(row)) continue;
     let off;
     let on;
 
@@ -244,12 +245,14 @@ md.push("");
 // Marginal effects
 // -----------------------------------------------------------------------------
 
-const axisLabels = {
-  fb: "Обратная связь компилятора",
-  budget: "Бюджет итераций 3 → 8",
-  mem: "QKV-память",
-  rag: "RAG",
-};
+const effectRows = [
+  ["Обратная связь компилятора при b=3", "fb", row => row.budget === 3],
+  ["Обратная связь компилятора при b=8", "fb", row => row.budget === 8],
+  ["Бюджет итераций 3 → 8 при FB=0", "budget", row => !row.fb],
+  ["Бюджет итераций 3 → 8 при FB=1", "budget", row => row.fb],
+  ["QKV-память", "mem", () => true],
+  ["RAG", "rag", () => true],
+];
 
 md.push(
   "## Средние маржинальные эффекты"
@@ -265,24 +268,21 @@ md.push(
   "|---|--:|--:|"
 );
 
-for (const axis of [
-  "fb",
-  "budget",
-  "mem",
-  "rag",
-]) {
+for (const [label, axis, include] of effectRows) {
   const dc = marginalEffect(
     axis,
-    "compileRate"
+    "compileRate",
+    include
   );
 
   const dp = marginalEffect(
     axis,
-    "passAt1"
+    "passAt1",
+    include
   );
 
   md.push(
-    `| ${axisLabels[axis]} | ${dc >= 0 ? "+" : ""}${(100 * dc).toFixed(1)} п.п. | ${dp >= 0 ? "+" : ""}${(100 * dp).toFixed(1)} п.п. |`
+    `| ${label} | ${dc >= 0 ? "+" : ""}${(100 * dc).toFixed(1)} п.п. | ${dp >= 0 ? "+" : ""}${(100 * dp).toFixed(1)} п.п. |`
   );
 }
 
@@ -295,7 +295,7 @@ md.push(
 md.push("");
 
 md.push(
-  "> Для фактора budget сравниваются режимы 8 и 3 итерации."
+  "> Эффекты feedback и бюджета сообщаются условно: feedback — отдельно при b=3 и b=8, бюджет — отдельно при FB=0 и FB=1."
 );
 
 md.push("");
@@ -326,7 +326,7 @@ md.push(
 );
 
 md.push(
-  "- Фактор `budget` определяет только максимальное число итераций агентного цикла."
+  "- Фактор `budget` определяет максимальное число итераций и анализируется отдельно при каждом состоянии feedback."
 );
 
 md.push(

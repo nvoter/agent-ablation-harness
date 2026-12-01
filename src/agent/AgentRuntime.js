@@ -51,6 +51,7 @@ class AgentRuntime {
     prompt,
     history,
     iterationLimit,
+    unbounded = false,
     continuationState,
     onStatus,
     onToolEvent,
@@ -91,15 +92,16 @@ class AgentRuntime {
     }
 
     const tools = this.toolExecutor.getToolDefinitions();
-    const maxIterations = normalizeIterationLimit(iterationLimit);
+    const maxIterations = unbounded ? null : normalizeIterationLimit(iterationLimit);
     const allowCodeBlockApply =
       Boolean(classification) && !NON_EDIT_INTENTS.has(classification.type);
 
-    for (let iteration = 0; iteration < maxIterations; iteration += 1) {
+    for (let iteration = 0; maxIterations === null || iteration < maxIterations; iteration += 1) {
+      const step = maxIterations === null ? `${iteration + 1}` : `${iteration + 1}/${maxIterations}`;
       onStatus?.(
         iteration === 0
           ? "Отправляю контекст в LLM endpoint..."
-          : `Продолжаю agent loop (${iteration + 1}/${maxIterations})...`
+          : `Продолжаю agent loop (${step})...`
       );
 
       const response = await this.openRouterClient.createChatCompletion({

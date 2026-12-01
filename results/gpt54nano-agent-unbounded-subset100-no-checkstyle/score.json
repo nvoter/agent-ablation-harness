@@ -1,0 +1,1802 @@
+[
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-starter-alibaba-nacos-discovery/src/main/java/com/alibaba/cloud/nacos/discovery/reactive/NacosReactiveDiscoveryClient.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      168,
+      170
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 1,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/f62a8a35741ae6c8e324b72fe4bb01a9e6832ef5aa6f9efb4f8d8f537c8631b8_logs/0000-358e9712a96dd91b.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/ast/expr/SQLListExpr.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/89f1b3d442d5563cb55578fcd7728c9edd5b613e1c01e9fd6debe6b117f43ef9_logs/0000-acc6f7db54374aa8.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-alibaba-sentinel-datasource/src/main/java/com/alibaba/cloud/sentinel/datasource/RuleType.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      36,
+      37
+    ],
+    "skipped_tests": 0,
+    "test_returncode": 1,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/e4431899e2f98fbed0de8f2f2c3f39dc25e5582e89a4b6b90123e728f9f925f1_logs/0000-2589df5b85b7e2da.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/SQLUtils.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      2072,
+      4372
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 1,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/b8fd599ac04f52b15dd6c01982072b665a5d7078bbe7a739eff6052524deed12_logs/0000-a52d1b6295c6bb28.log",
+    "has_todo": true,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-starter-alibaba-schedulerx/src/main/java/com/alibaba/cloud/scheduling/schedulerx/util/CronExpression.java",
+    "compile_errors": 1,
+    "compile_returncodes": [
+      1
+    ],
+    "test_result": [
+      0,
+      0
+    ],
+    "skipped_tests": 0,
+    "test_returncode": null,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/51aa406c6e83654f4b50c92ce008645d08deaacf430b9f807ec478f33fa3aeec_logs/0000-a472f5cfa658be3e.log",
+    "has_todo": true,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/wall/spi/PGWallProvider.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/f70a0f78d3f491e79bcfa160ee340322a971c1626967fb8c52d847428752fd83_logs/0000-79908ed2640790e0.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-alibaba-sentinel-datasource/src/main/java/com/alibaba/cloud/sentinel/datasource/factorybean/FileRefreshableDataSourceFactoryBean.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      192,
+      192
+    ],
+    "skipped_tests": 6,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/389a99ad4dae7078834996d83bdd6a8d0939885b888f186e41873631d5ac50dd_logs/0000-f853b0a2415ad99d.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/ast/SQLOrderBy.java",
+    "compile_errors": 1,
+    "compile_returncodes": [
+      1
+    ],
+    "test_result": [
+      0,
+      0
+    ],
+    "skipped_tests": 0,
+    "test_returncode": null,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/73f41a442d4fbbd88c9519e304211f462fee9719e9dba83b792c6f6c4f6ab0c1_logs/0000-efa25489a9caa036.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-tests/spring-cloud-alibaba-test-support/src/main/java/com/alibaba/cloud/testsupport/ContainerStarter.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      192,
+      192
+    ],
+    "skipped_tests": 6,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/18d0e8522a8fbe8a1c61536a221d930830e62cd5be0ca887ff3477224f41276f_logs/0000-d0b142b6225cfe6a.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/dialect/mysql/ast/MySqlKey.java",
+    "compile_errors": 1,
+    "compile_returncodes": [
+      1
+    ],
+    "test_result": [
+      0,
+      0
+    ],
+    "skipped_tests": 0,
+    "test_returncode": null,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/4ac4f88baec1622f0b93a74a3de3c4c4701bd3266060a1c1a381b398722e35ac_logs/0000-b74c379cc7b50ede.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-starter-alibaba-nacos-discovery/src/main/java/com/alibaba/cloud/nacos/registry/NacosRegistration.java",
+    "compile_errors": 1,
+    "compile_returncodes": [
+      1
+    ],
+    "test_result": [
+      0,
+      0
+    ],
+    "skipped_tests": 0,
+    "test_returncode": null,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/a32fd2f28347927377c3d67c9868de22a351e25b55bcb20516673affd3a0faaf_logs/0000-98eae0e43d022a03.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/filter/logging/Log4jFilter.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/8f55dbafe01e8870f953d0f0802d750b8d6663e3f919d9ac18558fb7e88c59ef_logs/0000-5c4ac3809cabf5f7.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-starter-alibaba-nacos-discovery/src/main/java/com/alibaba/cloud/nacos/event/NacosDiscoveryInfoChangedEvent.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      192,
+      192
+    ],
+    "skipped_tests": 6,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/6f8f8fc5a940d4f0c5244b265323ceb6748810a4a79469d90a87a8ff4b020317_logs/0000-6ff6a96610b6e8cf.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/ast/SQLOver.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/ddd4990ddd99151f55600f36cf68d3de2ecfd43b3502e20023d2af817936c50f_logs/0000-4865257963a53331.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-alibaba-sentinel-datasource/src/main/java/com/alibaba/cloud/sentinel/datasource/config/DataSourcePropertiesConfiguration.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      36,
+      37
+    ],
+    "skipped_tests": 0,
+    "test_returncode": 1,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/9c1695889a00f5e58bb79c649f0e9d2362dc4faf95fb606a16700af309dd8089_logs/0000-93ac6ed2537b5c6c.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/util/DruidPasswordCallback.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/c07509ad33191e1c3b831d60a409d5e4f5c435adf36d3d35e6128bb4d3da54d6_logs/0000-2fd0d5206cef7412.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-circuitbreaker-sentinel/src/main/java/com/alibaba/cloud/circuitbreaker/sentinel/SentinelConfigBuilder.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      192,
+      192
+    ],
+    "skipped_tests": 6,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/4d8ea61ef15b0d44720c1ec9e080dbb69c5b009faf39c715dd4a666280478315_logs/0000-737aef96b69a642b.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/ast/statement/SQLJoinTableSource.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/a7a5fe18430002a688767f7d74753728456dc9295f4fbbc2dbc9400835ff4030_logs/0000-c58f68fd7f1c3f34.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-circuitbreaker-sentinel/src/main/java/com/alibaba/cloud/circuitbreaker/sentinel/SentinelCircuitBreakerFactory.java",
+    "compile_errors": 1,
+    "compile_returncodes": [
+      1
+    ],
+    "test_result": [
+      0,
+      0
+    ],
+    "skipped_tests": 0,
+    "test_returncode": null,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/6e139be9990ca54ef059feb9a76509c4a775ee20eb88b56ae9091d86f5fc8cf5_logs/0000-2f315b966307c78d.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/wall/WallFunctionStat.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/bd95812022e992db10ac62361d08bad1e7952465ed09bf66c48645e5cd1f7ffa_logs/0000-b69830df0b7e5608.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-starter-stream-rocketmq/src/main/java/com/alibaba/cloud/stream/binder/rocketmq/properties/RocketMQCommonProperties.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      192,
+      192
+    ],
+    "skipped_tests": 6,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/94293470b4c7199320cf0f9ec4a1d7d87088ff2e5de1b9f6e3c88e9839388c27_logs/0000-a13952705d0cc820.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/dialect/mysql/ast/MySqlForceIndexHint.java",
+    "compile_errors": 1,
+    "compile_returncodes": [
+      1
+    ],
+    "test_result": [
+      0,
+      0
+    ],
+    "skipped_tests": 0,
+    "test_returncode": null,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/17b4a9fc2b1bc677d88b01105f2067e0a1e8a38fc94c042a7996185cc67dbe31_logs/0000-9d4e798d195b673e.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-alibaba-nacos-config/src/main/java/com/alibaba/cloud/nacos/annotation/NacosPropertiesKeyListener.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      192,
+      192
+    ],
+    "skipped_tests": 6,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/f509d5772ca1c5d79b2d026e788a594c5729c1118a45da382938cd78d9cd47ee_logs/0000-56d974159e7244cc.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/support/http/stat/WebAppStatManager.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/d968702b7497ba5a7a1ae7e23e16dbf508b16abccb58678423878879e4da17ef_logs/0000-18267681c0e1eb4e.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-alibaba-nacos-config/src/main/java/com/alibaba/cloud/nacos/client/NacosPropertySourceBuilder.java",
+    "compile_errors": 3,
+    "compile_returncodes": [
+      1
+    ],
+    "test_result": [
+      0,
+      0
+    ],
+    "skipped_tests": 0,
+    "test_returncode": null,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/28ae8120361d4988786d664a45b8dbc82fdcf88843113eced9b98669816cc0e0_logs/0000-23596328ea547cbb.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/util/DaemonThreadFactory.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4371,
+      4372
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 1,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/1139a200b866435a207c0a469613ca9b683e21ef63cde23ebba9c7700fb2dc3d_logs/0000-7e072c2f78c394d7.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-alibaba-sentinel-gateway/src/main/java/com/alibaba/cloud/sentinel/gateway/scg/SentinelSCGAutoConfiguration.java",
+    "compile_errors": 2,
+    "compile_returncodes": [
+      1
+    ],
+    "test_result": [
+      0,
+      0
+    ],
+    "skipped_tests": 0,
+    "test_returncode": null,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/65a19c9f87699753ecb70033e887734628c0d7842c30fc18ce5a2817b65281a3_logs/0000-72c8d1d3222ddc8e.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/ast/expr/SQLSizeExpr.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/2bbfca9f03cea821bc8808b82acdbe9b30c5c244ecf1644c05413590b165713a_logs/0000-455c80151fb2ab75.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-alibaba-sentinel-datasource/src/main/java/com/alibaba/cloud/sentinel/datasource/config/FileDataSourceProperties.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      192,
+      192
+    ],
+    "skipped_tests": 6,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/83c846b878d9dc2dd2ad07efbae6d6f07183787740154d9ea58edb401c2519be_logs/0000-da9f1f9a5f23ec19.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/ast/statement/SQLAlterTableAddConstraint.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/a661ee90eb24fb998693fe6c41a600462356af36ef3f3dc47c9cfbb6600a780e_logs/0000-101bddf7d0dbe4df.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-alibaba-nacos-config/src/main/java/com/alibaba/cloud/nacos/NacosConfigProperties.java",
+    "compile_errors": 1,
+    "compile_returncodes": [
+      1
+    ],
+    "test_result": [
+      0,
+      0
+    ],
+    "skipped_tests": 0,
+    "test_returncode": null,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/b5b374aee50ed713da6673713326207b9b3c08d0f5becc3eeb8247bff507f8ac_logs/0000-55c19c2dab495824.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/PagerUtils.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4333,
+      4372
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 1,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/c0467547f12fc678789915ab3b2fae647f5165bbd2d1d05e880c296466ed70e6_logs/0000-d7c894f7967214e3.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-examples/sentinel-example/sentinel-resttemplate-example/src/main/java/com/alibaba/cloud/examples/RestTemplateApplication.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      192,
+      192
+    ],
+    "skipped_tests": 6,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/b459f9c98e3a092a6fc8c3f0731df7f5ea65bc0133fbf5462a8cdce27d725974_logs/0000-4ee59ade829bb480.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/support/logging/SLF4JImpl.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/de4798b6338f34cf758bd553040aae8df80a553c0eabd747045b526e9babc251_logs/0000-4c24b03257eb93a0.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-starter-alibaba-sentinel/src/main/java/com/alibaba/cloud/sentinel/rest/SentinelClientHttpResponse.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      192,
+      192
+    ],
+    "skipped_tests": 6,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/ca4edb7957a690f823265d5ac8f75e35a44a708df633c8e05d251466d821842a_logs/0000-194189fa00488487.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/pool/ha/selector/RandomDataSourceRecoverThread.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/a0765c97401acb9c643dd857a87549ea78fb4039a9d54bdcf512393e1566c196_logs/0000-02c0eb36c8626cda.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-alibaba-nacos-config/src/main/java/com/alibaba/cloud/nacos/refresh/NacosConfigRefreshEvent.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      192,
+      192
+    ],
+    "skipped_tests": 6,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/91d2c4c1678a307c8cceec33ccff609a69f59ae43c19cb8b4764bd00cad22be4_logs/0000-e42840d96af829d6.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/ast/statement/SQLWhileStatement.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/74b7bde20dd22773d9a312ba9e64a80c5a3d8a80d745669bf83c40fa728a06f0_logs/0000-f68cab8977aae9aa.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-starter-alibaba-nacos-discovery/src/main/java/com/alibaba/cloud/nacos/registry/NacosGracefulShutdownDelegate.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      14,
+      15
+    ],
+    "skipped_tests": 0,
+    "test_returncode": 1,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/e0b6985068b1f50978ba09e06bfb79447aa2ffff0b239c166f55842443930544_logs/0000-608085f90b2f2cd4.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/mock/MockClob.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/d376ad65d3b6e2e245d992c98ce22c4919c965ddcd6fd6f45977dc74f73689ec_logs/0000-59ddafa71351e1dc.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-alibaba-nacos-config/src/main/java/com/alibaba/cloud/nacos/refresh/NacosRefreshHistory.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      192,
+      192
+    ],
+    "skipped_tests": 6,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/7fa90cf8ece41da00a0a12a704508f6ecc14689482344f957f0e3628e7098db8_logs/0000-36c3389a89495197.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/dialect/mysql/visitor/MySqlSchemaStatVisitor.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/0c8b16752b011d89422307d59634ebbc28957726f56b1a440d8a05b4910a2fd9_logs/0000-df8ac7b95dda68ae.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-circuitbreaker-sentinel/src/main/java/com/alibaba/cloud/circuitbreaker/sentinel/ReactiveSentinelCircuitBreaker.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      192,
+      192
+    ],
+    "skipped_tests": 6,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/f1a451cfed4eb64b1aa638dc19210e8f2c66c7514efca39f4c466fb38ae133b8_logs/0000-f27af86b4f1855c7.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/ast/expr/SQLExtractExpr.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/d2965a5b5ba70ede334daed182fffb246a90120e9fec0e83a8a3e5a30138d889_logs/0000-1ab1aee0729d20ae.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-tests/spring-cloud-alibaba-test-support/src/main/java/com/alibaba/cloud/testsupport/Tester.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      192,
+      192
+    ],
+    "skipped_tests": 6,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/da4f17daff138a93911e9922292b878f2c35ae04d0ec4c3be73cbd8295d87b40_logs/0000-f176c2b343f2c1b8.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/ast/expr/SQLBinaryExpr.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/de750ba702d6ae880ae2f1c1d790ed415a5906a78dc01f605bd4a7fbc4735b38_logs/0000-0c9126d07abddcaa.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-alibaba-sentinel-datasource/src/main/java/com/alibaba/cloud/sentinel/datasource/factorybean/NacosDataSourceFactoryBean.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      192,
+      192
+    ],
+    "skipped_tests": 6,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/30d1cd0d40b7d8e962b64c5071012efbf3cc6925670efb4b32d05da2857967b6_logs/0000-2321d651cf383c12.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/dialect/mysql/parser/MySqlExprParser.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      1033,
+      1511
+    ],
+    "skipped_tests": 0,
+    "test_returncode": 124,
+    "test_success": false,
+    "test_report_error": "Test command timed out after 600 seconds",
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/3a52e7ad9a90bd678ba7b038d417adb1f53641ad949c977f8efae4ee9e895550_logs/0000-5f94b3aa96dd7408.log",
+    "has_todo": true,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-starter-alibaba-sentinel/src/main/java/com/alibaba/cloud/sentinel/endpoint/SentinelEndpoint.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      192,
+      192
+    ],
+    "skipped_tests": 6,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/6ae42c5c2a112e6c1ea1a339c49a9c9e0f25f4694c3e5b5caea590b75886b85d_logs/0000-66f606a6e60a3d01.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/ast/statement/SQLSelect.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/837f56a7ae48b8004ec3739277384a87bb043e816a65604c824acee518166904_logs/0000-792a95ba4c64bdc4.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-circuitbreaker-sentinel/src/main/java/com/alibaba/cloud/circuitbreaker/sentinel/SentinelCircuitBreaker.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      192,
+      192
+    ],
+    "skipped_tests": 6,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/e86f1096215eddebe449c9866e5b47291cf8d7abbd8b5e90f87923104116100b_logs/0000-7ff3071897db7543.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/ast/statement/SQLCreateViewStatement.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/249ccef5fd52da40efe3fa68423d25340f13dfef367d8fae3c3d40e0c6b11977_logs/0000-761d6d2b8fb65fc1.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-starter-alibaba-nacos-discovery/src/main/java/com/alibaba/cloud/nacos/discovery/NacosServiceDiscovery.java",
+    "compile_errors": 3,
+    "compile_returncodes": [
+      1
+    ],
+    "test_result": [
+      0,
+      0
+    ],
+    "skipped_tests": 0,
+    "test_returncode": null,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/fba1f4eb86b65e519d64609d66804ccc6bbd28c2c180486e64dfe29da8ba7bc0_logs/0000-f6e3f9e26e231735.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/ast/expr/SQLIdentifierExpr.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4360,
+      4372
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 1,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/6ae0600611627c1f5d1ad1ef880e4784f7485bf99d5a610dfdea04fc4b47083f_logs/0000-932afda156fcfde8.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-starter-alibaba-nacos-discovery/src/main/java/com/alibaba/cloud/nacos/registry/NacosAutoServiceRegistration.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      192,
+      192
+    ],
+    "skipped_tests": 6,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/8443fa9a4bfcd34c16bc842d60968d351ba4867870968b69e698eb7b5518ea63_logs/0000-fe0d72e5a91db726.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/ast/expr/SQLGroupingSetExpr.java",
+    "compile_errors": 2,
+    "compile_returncodes": [
+      1
+    ],
+    "test_result": [
+      0,
+      0
+    ],
+    "skipped_tests": 0,
+    "test_returncode": null,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/8d1d198b0d3f4a40d0ed23dc40363b7ee11c7fb7593f3a7607bec03da08b148d_logs/0000-628f277ec8e923d9.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-starter-alibaba-nacos-discovery/src/main/java/com/alibaba/cloud/nacos/discovery/ServiceCache.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      192,
+      192
+    ],
+    "skipped_tests": 6,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/5f09e1902ecc784ce20a69de5918e1cd40acdcd3f8d2ef7fa1bcde0af2e00640_logs/0000-60be684afece3642.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/druid-spring-boot-3-starter/src/main/java/com/alibaba/druid/spring/boot3/autoconfigure/DruidDataSourceBuilder.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/5ad92fc6d49997cafc90a43442a06d74f16cbe4e24397fda551e69284d22a714_logs/0000-f3ee1bf1ba9a70db.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-circuitbreaker-sentinel/src/main/java/com/alibaba/cloud/circuitbreaker/sentinel/ReactiveSentinelCircuitBreakerFactory.java",
+    "compile_errors": 2,
+    "compile_returncodes": [
+      1
+    ],
+    "test_result": [
+      0,
+      0
+    ],
+    "skipped_tests": 0,
+    "test_returncode": null,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/ccfdb169ff6be2a43222af3e169d44dcfd795b41285952c0a1042ac42bf6ec56_logs/0000-03d150d57a9f31f3.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/support/http/AbstractWebStatImpl.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/8102c1dbb051a98453ea941b26f640dd17369989d8f2c5edea41347808910f27_logs/0000-02d41fabf90ef3dc.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-alibaba-nacos-config/src/main/java/com/alibaba/cloud/nacos/client/NacosPropertySource.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      192,
+      192
+    ],
+    "skipped_tests": 6,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/3162627b564f0f387c392d57cc81d183de80c2ac5cedf9364bcddd40d2a0f0f8_logs/0000-955e27bd1daba9da.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/ast/expr/SQLAllExpr.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/c168421a56a991a0bdff2a689d42e9227883689a0a4896ef6d9746934babd2fc_logs/0000-d2819206946d201f.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-cloud-starter-alibaba-nacos-discovery/src/main/java/com/alibaba/cloud/nacos/endpoint/NacosDiscoveryEndpoint.java",
+    "compile_errors": 1,
+    "compile_returncodes": [
+      1
+    ],
+    "test_result": [
+      0,
+      0
+    ],
+    "skipped_tests": 0,
+    "test_returncode": null,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/b787d2450a5cdfddbf13b029584c9803973bafd6ebeb41d0391883d79ab1be25_logs/0000-17b1a9ea9dd42243.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/dialect/db2/visitor/DB2SchemaStatVisitor.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/9ee94473beb4b9a84f49b0b12c41f9bac13dc0f143d02bafcde809708cc7a049_logs/0000-5f7dda7cf7d3da6f.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA02/spring-cloud-alibaba-starters/spring-alibaba-nacos-config/src/main/java/com/alibaba/cloud/nacos/NacosConfigManager.java",
+    "compile_errors": 1,
+    "compile_returncodes": [
+      1
+    ],
+    "test_result": [
+      0,
+      0
+    ],
+    "skipped_tests": 0,
+    "test_returncode": null,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/19fb87ac7486a8f6cbdde2252275cc318c293b739c1063d0e2c36c1763ddb53e_logs/0000-dba05fb5105928f6.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA03/core/src/main/java/com/alibaba/druid/sql/ast/statement/SQLInsertInto.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      4390,
+      4390
+    ],
+    "skipped_tests": 1,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/7ecd938c58591d8ade13eb3c526766b20f7741aff3768c13a9124b84863f2acf_logs/0000-5a1af03ae675320c.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/text/StrTokenizer.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11627,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 1,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/9e2acf040458640bba037a6c382afecee3a6517cc0c841f365d316d94e8ff8e9_logs/0000-2ee74afefc8299b7.log",
+    "has_todo": true,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/ObjectUtils.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      10613,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 1,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/6d47652301f532681dc6c2ceacca4948d937ca200f4fc0dd9a172c2c5b8b45a6_logs/0000-5cb629b3f7018eec.log",
+    "has_todo": true,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/BitField.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11682,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/1a8364dc077d16991b5584dae465a387bdc8b5a2be5937c5553365bcbb6e3c18_logs/0000-7972733d940e1ae8.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/tuple/MutablePair.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11682,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/a2fb6b65cd34d293d8fdb4af5700f0f5b1ecadb0b2c5c1b935d89826f9c5448c_logs/0000-2e10978200f0acdb.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/concurrent/ConstantInitializer.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11682,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/99e9fc63b94496652a16d6c1944450576f41f874237ef847196b267f9c1bedcf_logs/0000-d22af3e2f5828255.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/concurrent/AtomicSafeInitializer.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11682,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/861bcd698c98c9a8fccab12955ba42c9fd0afba36e56207a24449d68a356305c_logs/0000-73d232b241ccce50.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/compare/ComparableUtils.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11682,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/8d5b331178d38d41c77623d77bc38e46a4f0edc7409d3226655b429b52bb0b22_logs/0000-87452c53c1523b12.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/Streams.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11682,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/dfc044d4332e7b94c79917589a29ad56fe9358f1035164f4f75d549d6b4668d7_logs/0000-18b91fbba1f58216.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/LongRange.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11681,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 1,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/ec9678da70e251af17b0f33ab9decdd04ecb9130db0a28384adbcc41b7971ed4_logs/0000-8871e78d9e33b139.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/text/translate/UnicodeUnpairedSurrogateRemover.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11682,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/a10ccdf5f1233acd47c8a20d0b744b2d8b9e64dcdc6c9ed8ddc3955ff31b9cdf_logs/0000-75019b21af1c2aed.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/mutable/MutableByte.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11682,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/3b72639fc7f9bb41f300689548ab2deaaf242d3a8151e7c2129ff2ca8d3a7cce_logs/0000-8dbdff91cd74103a.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/Functions.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11682,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/02564b0d8c2ff495283d63ba6cc7c6f10dc50fde52cfab06352e5b439ec7170a_logs/0000-ace76dfe9dce47fc.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/reflect/TypeLiteral.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11681,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 1,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/596e663125440ac3951203bfb1040b2c4e185d4c7123a2f9fe6b06728ab0088d_logs/0000-f89586a24f56d0be.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/function/FailableIntFunction.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11682,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/5b3e340a343d2af2cc5034ce9b97992214b15c211b1330eb320f922d72a5077f_logs/0000-7f7ce4100bb93a85.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/CachedRandomBits.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11671,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 1,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/3b7c9e6ff121936eb6854130e9fceec35fa98452727bae1b511fef35d5b81def_logs/0000-6f50ac208e5fe813.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/BooleanUtils.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11590,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 1,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/ac2ce0f008b689f7319d67bb85c76bc73e65d31b56504092311b718b1cf24bb0_logs/0000-a24003906aa3be25.log",
+    "has_todo": true,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/IntegerRange.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11682,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/6c672bc21087e0f9b0c83acf736d6f0dcb7d8fdd7c3cea4e6cf57badd16525f7_logs/0000-d6bd542929aab766.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/builder/ToStringBuilder.java",
+    "compile_errors": 6,
+    "compile_returncodes": [
+      1
+    ],
+    "test_result": [
+      0,
+      0
+    ],
+    "skipped_tests": 0,
+    "test_returncode": null,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/e0ec293039037967637507c073367d55418d565631bf1f85f4ebd0ddd1f1988c_logs/0000-11755c758114dfa8.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/concurrent/AbstractConcurrentInitializer.java",
+    "compile_errors": 2,
+    "compile_returncodes": [
+      1
+    ],
+    "test_result": [
+      0,
+      0
+    ],
+    "skipped_tests": 0,
+    "test_returncode": null,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/5aef7f809ebfa79e122afaa2fbc675ce204cd8140c3b386d17c4e9a436f43a2c_logs/0000-0e3513ff643ad2e8.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/function/FailableToLongFunction.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11683,
+      11683
+    ],
+    "skipped_tests": 37,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/9bdc4ea2300fbc9b2d784a03e32555c2ad1f18879359ed20a27ccc5bf5d64452_logs/0000-c2275da10ca61aa7.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/stream/LangCollectors.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11682,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/8106614cc56b3fb31e420de2c6dff784d0a8e5a75e164fc120fecc9bc47327ca_logs/0000-760a1aeaae05380d.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/tuple/Pair.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11681,
+      11681
+    ],
+    "skipped_tests": 39,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/b99eab026f1816314737b3ac55fb30bb380632fd1191c7f5b345ed7b8210fade_logs/0000-2c9247d3a0ed28d1.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/mutable/MutableLong.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11682,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/032c69121cad446f11b6950bc03aba3233fa5ad955ef6e72a42d1877a9d493a7_logs/0000-7654fb42ba32772f.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/builder/MultilineRecursiveToStringStyle.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11682,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/e9250725e60a7ea4152c6cac2a0f4a89776de6f5b3f2b19305e21846bc6f7877_logs/0000-cd56b8657a5a9d00.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11679,
+      11683
+    ],
+    "skipped_tests": 37,
+    "test_returncode": 1,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/e92009d5a5884d258ac19e22cc18f7360db2e7c04d19600a3b4daed9d07210dd_logs/0000-e7baca940ff2c009.log",
+    "has_todo": true,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/time/FastTimeZone.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11681,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 1,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/88aa244f6e0b015e5f607477def499188ae45172bb6530dd4356fa464173430b_logs/0000-21dc7a43e45e05e2.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/function/FailableIntConsumer.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11682,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/f80901e82ccb2af450a3af04f00113f5d4054eda7503307ababd5ddcc93ec8c8_logs/0000-d6feb75f3139a0cc.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/builder/ToStringStyle.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      115,
+      11717
+    ],
+    "skipped_tests": 7,
+    "test_returncode": 1,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/f426f4e396aa90039d8fc29c3fa9ba96801f98e8e5c942c22c80db65fdea04c0_logs/0000-0ec31f4f236e8870.log",
+    "has_todo": true,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/function/FailableLongFunction.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11682,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/b943a2f89c56c71a2e6ee59d9fb6eee32af361e82a2a8f5bad2904f25ba7512a_logs/0000-4e84d12efff23ab9.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/reflect/MethodUtils.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11633,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 1,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/a36cd7d99590839babde089db5593832d456b61487cfed37574c28fab2e18c7d_logs/0000-cf29c4298fdd5a3a.log",
+    "has_todo": true,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/concurrent/EventCountCircuitBreaker.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11682,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/53dce75a5c807f1e7011a59a7d78adf05849fc1098015c2fc6e7393b2a994883_logs/0000-dcb0529777c338ea.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/AppendableJoiner.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11682,
+      11682
+    ],
+    "skipped_tests": 38,
+    "test_returncode": 0,
+    "test_success": true,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/066fcddd382ebd8d5dc05bc0590d13657bc01f7e2b64e6e4a5f982243247c4ca_logs/0000-bd048f5357364202.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/ThreadUtils.java",
+    "compile_errors": 12,
+    "compile_returncodes": [
+      1
+    ],
+    "test_result": [
+      0,
+      0
+    ],
+    "skipped_tests": 0,
+    "test_returncode": null,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/227b43f12ea5d4826703e82afac3579127dc338b723919cc26073f0b3419f2b2_logs/0000-f0f2e7b8fcfabd8d.log",
+    "has_todo": false,
+    "can_replace": true
+  },
+  {
+    "task_id": "PA04/src/main/java/org/apache/commons/lang3/time/FastDateFormat.java",
+    "compile_errors": 0,
+    "compile_returncodes": [
+      0
+    ],
+    "test_result": [
+      11681,
+      11683
+    ],
+    "skipped_tests": 37,
+    "test_returncode": 1,
+    "test_success": false,
+    "test_report_error": null,
+    "log_path": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/score-tasks/8f998d60f5343284d13bd0ce8a38887db67778c927a02c8dba59d92c0508e5fe_logs/0000-e07a05dfc2818ab0.log",
+    "has_todo": false,
+    "can_replace": true
+  }
+]

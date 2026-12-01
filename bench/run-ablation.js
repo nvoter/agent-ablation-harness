@@ -83,8 +83,13 @@ async function probe() {
   console.log("Model API and tool calling OK", client.stats);
 }
 function scoreConfig(samples, score) {
+  const env = { ...process.env };
+  if (settings.skipCheckstyle) env.JAVABENCH_SKIP_CHECKSTYLE = "1";
+  else delete env.JAVABENCH_SKIP_CHECKSTYLE;
+  if (settings.testTimeoutSecs) env.JAVABENCH_TEST_TIMEOUT = String(settings.testTimeoutSecs);
+  else delete env.JAVABENCH_TEST_TIMEOUT;
   execFileSync(settings.python, [path.join(__dirname, "score-samples.py"), "--root", settings.jbRoot,
-    "--samples", samples, "--output", score], { stdio: "inherit", env: process.env });
+    "--samples", samples, "--output", score], { stdio: "inherit", env });
   return JSON.parse(fs.readFileSync(score, "utf8"));
 }
 async function main() {
@@ -95,10 +100,11 @@ async function main() {
   const only = (process.env.BENCH_ONLY || "").split(",").filter(Boolean);
   for (const name of only) if (!CONFIGS.some(c => c.name === name)) throw new Error(`Unknown config: ${name}`);
   const configs = only.length ? CONFIGS.filter(c => only.includes(c.name)) : CONFIGS;
-  const manifest = { version: 2, model: settings.model, endpoint: settings.endpoint,
+  const manifest = { version: 4, model: settings.model, endpoint: settings.endpoint,
     temperature: settings.temperature, maxTokens: settings.maxTokens,
     maxActiveFileChars: settings.maxActiveFileChars,
     maxFileChars: settings.maxFileChars, compileTimeoutMs: settings.compileTimeoutMs,
+    skipCheckstyle: settings.skipCheckstyle, testTimeoutSecs: settings.testTimeoutSecs,
     sourceHash: fingerprint(path.join(__dirname, "..", "src")) + fingerprint(__dirname),
     evaluatorHash: crypto.createHash("sha256").update(fs.readFileSync(path.join(settings.jbRoot, "evaluation.py")))
       .update(fs.readFileSync(path.join(settings.jbRoot, "app", "test_env.py"))).digest("hex"),

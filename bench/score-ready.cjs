@@ -12,17 +12,16 @@ const settings = require("./settings");
 
 const watch = process.argv.includes("--watch");
 const watchIntervalMs = Math.max(1000, Number(process.env.BENCH_SCORE_WATCH_INTERVAL_MS || 30000));
-const skippedConfigs = new Set((process.env.BENCH_SCORE_SKIP_CONFIGS || "")
-  .split(",").map(value => value.trim()).filter(Boolean));
-const skippedTaskIds = new Set((process.env.BENCH_SCORE_SKIP_TASK_IDS || "")
-  .split(",").map(value => value.trim()).filter(Boolean));
-const taskSkipConfigs = new Set((process.env.BENCH_SCORE_SKIP_TASK_CONFIGS || "")
-  .split(",").map(value => value.trim()).filter(Boolean));
 const subset = JSON.parse(fs.readFileSync(settings.subset, "utf8"));
 const expected = subset.task_ids?.length;
 if (!Number.isInteger(expected) || expected < 1) {
   throw new Error(`Invalid subset: ${settings.subset}`);
 }
+const evaluatorEnv = { ...process.env };
+if (settings.skipCheckstyle) evaluatorEnv.JAVABENCH_SKIP_CHECKSTYLE = "1";
+else delete evaluatorEnv.JAVABENCH_SKIP_CHECKSTYLE;
+if (settings.testTimeoutSecs) evaluatorEnv.JAVABENCH_TEST_TIMEOUT = String(settings.testTimeoutSecs);
+else delete evaluatorEnv.JAVABENCH_TEST_TIMEOUT;
 
 const lock = path.join(settings.resultsDir, ".score-ready.lock");
 fs.mkdirSync(settings.resultsDir, { recursive: true });
@@ -47,10 +46,6 @@ function scoreReadyConfigs() {
 
   let scored = 0;
   for (const config of configs) {
-    if (skippedConfigs.has(config)) {
-      console.log(`[${config}] skipped by configuration filter`);
-      continue;
-    }
     const dir = path.join(settings.resultsDir, config);
     const checkpoints = fs.readdirSync(path.join(dir, "checkpoints"))
       .filter(name => name.endsWith(".json"));
@@ -66,16 +61,10 @@ function scoreReadyConfigs() {
       continue;
     }
 
-    const taskFilters = taskSkipConfigs.has(config) ? skippedTaskIds : new Set();
     const rows = fs.readFileSync(samples, "utf8").split("\n").filter(Boolean);
-    const selectedRows = taskFilters.size === 0 ? rows : rows.filter(line => {
-      try { return !taskFilters.has(JSON.parse(line).task_id); } catch (_) { return false; }
-    });
-    const filteredCount = rows.length - selectedRows.length;
-    const input = filteredCount === 0 ? samples : path.join(dir, "score-filtered-samples.jsonl");
-    if (filteredCount > 0) fs.writeFileSync(input, selectedRows.join("\n") + "\n");
-    const output = path.join(dir, filteredCount > 0 ? "score-filtered.json" : "score.json");
-    const expectedScores = selectedRows.length;
+    const input = samples;
+    const output = path.join(dir, "score.json");
+    const expectedScores = rows.length;
     if (fs.existsSync(output)) {
       try {
         if (JSON.parse(fs.readFileSync(output, "utf8")).length === expectedScores) continue;
@@ -84,11 +73,11 @@ function scoreReadyConfigs() {
       }
     }
 
-    console.log(`[${config}] scoring ${expectedScores} generated tasks${filteredCount ? `; filtered tasks=${filteredCount}` : ""}`);
+    console.log(`[${config}] scoring ${expectedScores} generated tasks`);
     execFileSync(settings.python, [path.join(__dirname, "score-samples.py"),
       "--root", path.resolve(settings.jbRoot),
       "--samples", path.resolve(input),
-      "--output", path.resolve(output)], { stdio: "inherit", env: process.env });
+      "--output", path.resolve(output)], { stdio: "inherit", env: evaluatorEnv });
     scored += 1;
   }
   if (scored) console.log(`Completed scoring for ${scored} ready configuration(s).`);

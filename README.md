@@ -38,7 +38,9 @@ lab/
 В корне `agent-ablation-harness` выполните:
 
 ```bash
+cd bench
 npm ci
+cd ..
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r bench/requirements.txt
@@ -52,6 +54,9 @@ export BENCH_PYTHON="$PWD/.venv/bin/python"
 export JAVA_HOME="$(brew --prefix openjdk@21)/libexec/openjdk.jdk/Contents/Home"
 export BENCH_JAVA_HOME="$JAVA_HOME"
 export PATH="$JAVA_HOME/bin:$PATH"
+# The benchmark evaluator must match the clean, code-only protocol.
+export BENCH_SKIP_CHECKSTYLE=1
+export BENCH_TEST_TIMEOUT_SECONDS=600
 ```
 
 ## Настройка модели
@@ -117,15 +122,30 @@ node bench/aggregate-scores.cjs
 
 Скрипт создаёт `report.md`, `report.csv` и `results.json` в `BENCH_RESULTS_DIR`.
 
-## Включённый результат
+## Чистый агент и датасет K/V
 
-В [`results/gpt54nano-full/`](results/gpt54nano-full/) сохранены итоговые таблицы и 16 поконфигурационных score-файлов полного прогона GPT-5.4-nano на 100 задачах. Все score-файлы содержат по 100 строк. 
+Для базового прогона без feedback, QKV-памяти, RAG и ограничения числа
+model calls используется отдельный сценарий. Он сохраняет по одной записи на
+задачу с ключом `K` (изменение) и после оценки добавляет `V` (компиляция и
+тесты):
 
-В трёх конфигурациях `fb1` с бюджетом 3 оценка `CachedRandomBits` не завершилась; задача оценена вручную и сохранена в данных как неуспешная: 0 по компиляции, тестам и Pass@1. Она входит в знаменатель из 100 задач.
+```bash
+node bench/utils/run_agent.cjs \
+  --output "$PWD/runs/gpt54nano-agent-unbounded-subset100/samples.jsonl"
+
+node bench/utils/run_agent.cjs \
+  --output "$PWD/runs/gpt54nano-agent-unbounded-subset100/samples.jsonl" \
+  --score --without-checkstyle --test-timeout 600
+```
+
+Второй вызов создаёт рядом `score.json`, `kv.jsonl` и `memory_corpus.jsonl`.
+Файлы результатов (`runs/`, `experiments/`, traces и API-ключи) намеренно не
+входят в репозиторий; их следует архивировать вместе с `manifest.json` для
+factorial-прогона либо `samples.jsonl.config.json` для чистого агента.
 
 ## Полезные утилиты
 
 - `watch-responses.cjs` — показывает готовые checkpoint-ответы без остановки генерации;
 - `score-ready.cjs` — оценивает завершённые конфигурации, не дожидаясь конца всего прогона;
 - `summarize-score.cjs` и `summarize-all-scores.cjs` — выводят компактную сводку метрик;
-- `aggregate-scores.cjs` — формирует финальную таблицу и маржинальные эффекты факторов.
+- `aggregate-scores.cjs` — формирует финальную таблицу, условные эффекты feedback/budget и маржинальные эффекты QKV/RAG.

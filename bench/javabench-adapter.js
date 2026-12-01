@@ -10,8 +10,15 @@ function selectedIds() {
 }
 const PROJECTS = [...new Set(selectedIds().map(id => id.split("/")[0]))];
 function loadTasks(projectId) {
-  return fs.readFileSync(path.join(JB_ROOT, "datasets", "minimum-context", `data-${projectId}.jsonl`), "utf8")
-    .split("\n").filter(l => l.trim()).map(l => ({ ...JSON.parse(l), projectId }));
+  // javabench-remaster-gold keeps the frozen subset in one ordered JSONL.
+  // The split layout remains supported only for self-contained legacy bundles.
+  const combined = path.join(JB_ROOT, "datasets", "gold-valid", "minimum-context.jsonl");
+  const source = fs.existsSync(combined)
+    ? combined
+    : path.join(JB_ROOT, "datasets", "minimum-context", `data-${projectId}.jsonl`);
+  return fs.readFileSync(source, "utf8").split("\n").filter(l => l.trim())
+    .map(l => JSON.parse(l)).filter(task => task.task_id.startsWith(`${projectId}/`))
+    .map(task => ({ ...task, projectId }));
 }
 function loadAllTasks(projectIds = PROJECTS) { return projectIds.flatMap(loadTasks); }
 function loadSubsetTasks() {

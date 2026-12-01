@@ -1,11 +1,15 @@
 "use strict";
 
-// Full 2^4 factorial matrix over four experimental factors.
+// Full 2^4 ablation plan with conditional analysis of feedback and budget.
 //
 //   fb       — compiler feedback available to the agent (0/1)
 //   budget   — maximum agent iterations: 3 or 8
 //   memory   — QKV similar-change memory (src/memory/*)
 //   rag      — ContextCollector retrieval of imports/related sources
+//
+// The agent loop can still make multiple LLM calls without compiler feedback.
+// Keep fb=0/b=3 and fb=0/b=8, then report budget effects separately for fb=0
+// and fb=1 rather than as one unconditional main effect.
 
 function name(axes) {
   return [

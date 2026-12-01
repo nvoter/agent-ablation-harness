@@ -1,0 +1,12 @@
+{
+  "source": "instruction.md",
+  "corpus": "/Users/nvoter/Desktop/lab/javabench-remaster-gold/runs/gpt54nano-agent-subset100/without-checkstyle/memory_corpus.jsonl",
+  "criteria": "Functional transfer or directly relevant compile/test diagnostics; code-style similarity excluded.",
+  "pairs": 9900,
+  "grade_counts": {
+    "0": 9806,
+    "1": 44,
+    "2": 50
+  },
+  "nonzero_pairs": 94
+}
